@@ -1,0 +1,479 @@
+# GMINER ASIC FIRMWARE END USER LICENSE AGREEMENT
+# NON-EXCLUSIVE SOFTWARE LICENSE
+
+Version 1.0
+Last updated: 4 December 2026
+
+Copyright © 2026 OOO "DevelSoft". All rights reserved.
+
+## IMPORTANT NOTICE
+
+This English translation is provided for convenience. The Russian text is authoritative and
+prevails if the two versions differ.
+
+Read this Agreement before downloading, installing or running the Firmware. Section 2 explains
+how you accept its terms.
+
+1. Parties and subject of the Agreement
+
+1.1. DevelSoft Limited Liability Company (OGRN 1136451001280, INN 6451000678), referred to as
+the “Developer”, grants an individual or legal entity, referred to as the “User”, the right to
+use GMiner ASIC Firmware under this Agreement.
+
+1.2. “Firmware” means the GMiner ASIC software for the control boards of supported ASIC miners.
+It includes the mining program, the embedded web interface and the device management tools.
+“Distribution Package” means a Firmware image or update package released by the Developer
+(including a .gmu file), or a GMiner Toolkit installation package containing the Firmware,
+including one with partner branding authorized by the Developer. The terms governing use of the
+Firmware apply to each of these forms of delivery.
+
+2. Acceptance of the Agreement
+
+2.1. This Agreement is a public offer by the Developer. Articles 435, 437 and 438 of the Civil
+Code of the Russian Federation apply to the offer and its acceptance. The license agreement is
+concluded under the simplified procedure provided for in Article 1286(5) of that Code.
+
+2.2. Read the terms before downloading or installing the Firmware. Once you have had the
+opportunity to review this Agreement, you accept it in full when you download or copy the
+Firmware, write it to device memory, or run it, including when it comes preinstalled. If you do
+not accept the terms, refrain from installing or using the Firmware and delete any copies you
+have received. By accepting the Agreement on behalf of an organization or installing the
+Firmware on someone else’s equipment, you confirm that you have authority to do so.
+
+3. Rights in Firmware components
+
+3.1. The Developer retains exclusive rights in its own programs, documentation, visual design
+and GMiner brand identifiers. The User receives the rights of use set out in this Agreement.
+
+4. Scope of the license
+
+4.1. The Developer grants the User a non-exclusive, non-transferable license without the right
+to sublicense. The license applies worldwide for the duration of the exclusive right unless
+terminated earlier under Section 12. Section 5 sets out the consideration for the license.
+
+4.2. The User may obtain the Distribution Package from the sources specified in Section 6 and
+install, run, configure and update the Firmware on compatible devices that the User owns or
+lawfully manages. Permitted uses include commercial mining, managing a fleet of devices, making
+technically necessary copies, backing up settings and making an archival copy of the Firmware to
+the extent permitted by law.
+
+4.3. The User’s employees and contractors may perform these activities on the User’s behalf on
+devices they are authorized to service. The User is responsible for their compliance with this
+Agreement. Each version is governed by the terms accompanying its Distribution Package or
+published for that version by the Developer. The procedure in Section 2 applies to acceptance of
+the terms of an update.
+
+5. Developer fee, partner fees and maintenance fee
+
+5.1. The User carries out mining with the Firmware on equipment the User owns or is authorized
+to use. The User decides when to start and stop mining and selects the pools for the User’s
+share of the hashrate. Under this Agreement, the Developer licenses the Firmware. Granting the
+license and receiving consideration for it do not, by themselves, make the Developer a miner.
+The Developer does not mine on the User’s behalf or assume the User’s obligations as a miner.
+The User is solely responsible for complying with all mining requirements that apply to the
+User, including registration, reporting, taxes and restrictions on electricity use.
+
+The consideration for the license is a share of the device’s computing power during mining.
+Under the standard terms, a total of 3% of the device’s hashrate is allocated to mining jobs for
+fee recipients. If no partner fees apply, the full 3% is allocated to the developer fee
+(DevFee). In a partner configuration, that same 3% includes the Developer’s share and the
+separate partner shares described in Section 5.2. The Firmware executes jobs from the respective
+pools on the User’s device. No transfer from the User’s wallet is required. The amounts actually
+credited depend on the work the pool accepts (shares), the difficulty and connection
+availability. An unavailable fee pool does not in itself incur a penalty.
+
+5.2. In a partner configuration, the Firmware automatically allocates the computing power
+specified in Section 5.1 on the User’s equipment. The device executes jobs for the Developer and
+for each partner according to their respective shares. It submits the results of a partner’s
+jobs directly to the pool under that partner’s account. The partner is entitled to the proceeds
+from those jobs. The Developer does not receive or hold those funds, remit them to the partner
+or assume responsibility for payments between the pool and the partner. Large farms and partners
+may have separately agreed terms. If the Developer changes the standard rate for a future
+release, it will state the new rate in the terms for that version before the User accepts them.
+
+5.3. After accounting for the Developer’s and partners’ shares, the User may, at the User’s
+discretion, allocate part of the remaining computing power to a maintenance fee. To do so, the
+User enables “Maintenance Fee” in the pool settings and specifies the rate and the recipient’s
+pools. An administrator may do this with the equipment owner’s informed consent. The Firmware
+calculates the specified rate as a percentage of the device’s total hashrate. For example, if
+the Developer and partners together account for 3% and the maintenance fee is set to 10%, 10% of
+the total hashrate goes to the maintenance recipient’s pools and 87% to the User’s pools.
+
+The User and the maintenance provider set the terms of service and payment. The Developer
+provides the means to configure the allocation of computing power. It does not set the
+maintenance fee, select its recipient, participate in payments or govern the parties’
+relationship concerning that fee.
+
+5.4. The User must not bypass the DevFee mechanism or deliberately interfere with fee
+calculation, connections to fee pools or job accounting in order to reduce the fee, conceal it
+or redirect it to another recipient.
+
+6. Obtaining the Firmware and verifying authenticity
+
+6.1. The official download sources are the downloads section of the GMiner website and the
+releases page of the GMiner ASIC repository. The Developer may also designate another source in
+writing or authorize a distributor to supply specific Distribution Packages.
+
+https://gminer.pro/download/
+https://github.com/develsoftware/GMinerAsicRelease/releases
+
+6.2. Before installation, check the release, device model and control board type against the
+compatibility information. If a checksum or signature has been published for the file, verify
+it. Links in chats, reviews and catalogs do not in themselves establish the origin of a copy
+hosted there. The GMiner ASIC documentation lists the official repository and project channels.
+
+7. Distribution and restrictions
+
+7.1. Supplying copies of the Firmware to third parties or making copies available to them,
+whether for payment or free of charge, requires the Developer’s prior written permission. That
+permission is limited to the agreed versions, delivery methods, territory and term. This applies
+to mirrors and file-hosting sites, distribution through third-party installers and bulk
+deployment services, and commercial supply of devices with the Firmware preinstalled. A partner
+may customize the branding of the Toolkit and distribute it within the scope of its
+authorization.
+
+7.2. Subject to mandatory provisions of law, separate written permission is required to modify,
+decompile, disassemble or create derivative versions of the Developer’s own components, or to
+repackage the Distribution Package. The User must not pass off a modified build as official,
+bypass authenticity or integrity checks on the Developer’s own components, falsify signatures or
+version information, remove this Agreement or rights notices, or help others carry out any of
+these acts. Section 4.2 permits normal configuration of pools, operating profiles and device
+settings.
+
+7.3. To install the Firmware on someone else’s device, mine on it or manage it remotely, the
+User must have informed permission from the owner or the owner’s authorized representative.
+Covert mining is prohibited.
+
+8. Documentation, links and brand identifiers
+
+8.1. The User may use the Developer’s instructions, release notes and illustrations to install
+and operate the Firmware. Ordinary links to the official page and good-faith references to
+GMiner ASIC to identify the product are permitted. Quotations are permitted to the extent
+justified by their purpose and allowed by law, with attribution to the author and source.
+
+8.2. The Developer’s written permission is required to republish documentation or illustrations
+beyond these limits, translate materials for distribution or use the Developer’s branding. A
+website, domain name, advertisement or download link must not be presented in a way that falsely
+suggests an official source or an approved partnership. GitHub’s terms also apply to use of the
+public repository’s features.
+
+9. Installation and operation
+
+9.1. Before writing an image, back up your settings and check the recovery procedure for the
+device. An incompatible image, power failure or interruption while the image is being written
+can cause loss of settings, downtime or failure of the control board to boot. Recovery may
+require separate recovery media or servicing.
+
+9.2. The User selects the operating profile and is responsible for ensuring that chip
+frequencies, voltage, power supply load and cooling mode are within the equipment’s
+capabilities. Autotuning and thermal protection help manage the load. Inadequate cooling or
+unsuitable settings can cause overheating, accelerated wear, damage to hashboards or the power
+supply, or fire. The equipment supplier or manufacturer sets the hardware warranty terms subject
+to applicable law. Installing third-party firmware and overclocking may affect warranty service.
+
+9.3. The Firmware exchanges mining jobs with pools, requests fee parameters and sends technical
+information to the statistics server, including the device identifier, partner affiliation if
+any, Firmware version, model and operating metrics such as hashrate, power and temperature. The
+User is responsible for selecting their mining pools, safeguarding access credentials and
+restricting access to the web interface, API and settings backups.
+
+9.4. The User must comply with requirements applicable to their activities, including those
+concerning mining, electricity consumption, registration, taxation, data protection, export
+controls and sanctions.
+
+10. Warranties and external services
+
+10.1. To the extent permitted by law, the Firmware is provided “as is”. The Developer does not
+guarantee any particular hashrate, energy consumption or return, uninterrupted operation,
+retention of settings during updates or recovery of the device from every type of failure. The
+respective providers set the terms for servicing equipment and operating pools, networks and
+wallets.
+
+10.2. The Developer may release fixes and updates. A published release note or a response from
+technical support does not in itself set a deadline for fixing a defect or create an obligation
+to support every model in future releases.
+
+11. Liability
+
+11.1. To the extent permitted by law, the Developer is not liable for losses arising from use of
+the Firmware or inability to use it, including farm downtime, loss of data or income, damage to
+equipment, recovery costs and electricity costs. This limitation also covers losses resulting
+from rejected shares, incorrect pool or wallet details, network failures and the use of images
+from unauthorized sources.
+
+11.2. The limitations on warranties and liability preserve all User rights and Developer
+liability that the parties cannot exclude or limit by law.
+
+12. Termination and remedies
+
+12.1. The User may terminate the license by ceasing to use the Firmware and deleting copies from
+their devices and storage media. If the User breaches this Agreement, the license terminates at
+the time of the breach unless mandatory law requires a different procedure. Upon termination,
+the User must cease use and distribution and delete the copies of the Developer’s own components
+under their control, including copies on control boards. If necessary to continue operating the
+equipment, install other compatible firmware.
+
+12.2. The Developer may seek cessation of an infringement, removal of unlawfully hosted copies,
+damages or statutory compensation, and may pursue other remedies available by law. Provisions
+concerning rights in components and materials, obligations arising before termination, liability
+and dispute resolution survive termination to the extent their nature requires.
+
+13. Governing law and disputes
+
+13.1. This Agreement is governed by the laws of the Russian Federation. Disputes are heard by a
+competent court of the Russian Federation in accordance with applicable rules of jurisdiction
+and venue. Mandatory rules concerning consumer rights and access to the courts remain in effect.
+
+14. Final provisions
+
+14.1. If any provision is held invalid, the remaining provisions remain in effect. The Developer
+may exercise a right at a later time even if it did not exercise it immediately. Any transfer of
+the User’s rights under the Agreement requires the Developer’s prior written consent. The
+transfer of the exclusive right to another right holder is governed by law.
+
+14.2. This Agreement, together with the terms expressly specified for the relevant version and
+any applicable separately agreed terms, defines the scope of the license. Questions about a
+particular release may be sent through the project’s official contact channel.
+
+https://t.me/gminer_asic
+
+---
+
+# ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ GMINER ASIC FIRMWARE
+# ПРОСТАЯ (НЕИСКЛЮЧИТЕЛЬНАЯ) ЛИЦЕНЗИЯ НА ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ
+
+Версия 1.0
+Дата последнего обновления: 4 декабря 2026 года
+
+Copyright © 2026 ООО «ДевелСофт». Все права защищены.
+
+## ВАЖНОЕ УВЕДОМЛЕНИЕ
+
+Русский текст соглашения является основным. Английский перевод приведён для удобства. При
+расхождениях применяется русский текст.
+
+До загрузки, установки или запуска Прошивки ознакомьтесь с условиями соглашения. Порядок их
+принятия изложен в разделе 2.
+
+1. Стороны и предмет соглашения
+
+1.1. Общество с ограниченной ответственностью «ДевелСофт» (ОГРН 1136451001280, ИНН 6451000678),
+далее «Разработчик», предоставляет физическому или юридическому лицу, далее «Пользователь»,
+право использовать GMiner ASIC Firmware на условиях настоящего соглашения.
+
+1.2. «Прошивка» — программное обеспечение GMiner ASIC для управляющих плат поддерживаемых
+ASIC-майнеров. В него входят программа майнинга, встроенный веб-интерфейс и средства управления
+устройством. «Комплект поставки» — выпущенный Разработчиком образ или пакет обновления Прошивки
+(в том числе файл .gmu) либо установочный комплект GMiner Toolkit с Прошивкой, в том числе в
+партнёрском оформлении, согласованном с Разработчиком. Условия использования Прошивки действуют
+при любом из этих способов поставки.
+
+2. Принятие соглашения
+
+2.1. Настоящее соглашение является публичной офертой Разработчика. К оферте и её акцепту
+применяются статьи 435, 437 и 438 Гражданского кодекса Российской Федерации. Лицензионный
+договор заключается в упрощённом порядке по пункту 5 статьи 1286 того же кодекса.
+
+2.2. Ознакомьтесь с условиями до загрузки или установки. Получив возможность ознакомиться с
+соглашением, Пользователь принимает его целиком, когда загружает, копирует, записывает в память
+устройства или запускает Прошивку, в том числе предустановленную. Если условия вам не подходят,
+откажитесь от установки и использования и удалите полученные копии. Принимая соглашение от имени
+организации или устанавливая Прошивку на чужое оборудование, вы подтверждаете свои полномочия.
+
+3. Права на компоненты Прошивки
+
+3.1. Разработчик сохраняет исключительные права на собственные программы, документацию,
+оформление и обозначения GMiner. Пользователю предоставляются права использования, перечисленные
+в настоящем соглашении.
+
+4. Пределы лицензии
+
+4.1. Разработчик предоставляет Пользователю простую (неисключительную) лицензию без права
+передачи и сублицензирования. Она действует во всём мире в течение срока исключительного права,
+если не прекращена ранее по разделу 12. Вознаграждение определено в разделе 5.
+
+4.2. Пользователь вправе получать Комплект поставки из источников, указанных в разделе 6,
+устанавливать, запускать, настраивать и обновлять Прошивку на совместимых устройствах, которыми
+он владеет или правомерно управляет. Это включает коммерческий майнинг, управление парком
+устройств, создание технически необходимых копий, резервное копирование настроек и создание
+архивной копии Прошивки в пределах, допускаемых законом.
+
+4.3. Работники и подрядчики Пользователя вправе выполнять эти действия от его имени на законно
+обслуживаемых устройствах. Пользователь отвечает за соблюдение ими соглашения. Для каждой версии
+действуют условия, приложенные к её Комплекту поставки либо опубликованные для неё
+Разработчиком. Условия обновления принимаются в порядке, предусмотренном разделом 2.
+
+5. Комиссия разработчика, партнёрские комиссии и плата за обслуживание
+
+5.1. Майнинг с использованием Прошивки осуществляет Пользователь на оборудовании, которым он
+владеет или правомерно пользуется. Пользователь принимает решение о запуске и остановке майнинга
+и выбирает пулы для своей доли хешрейта. По настоящему соглашению Разработчик предоставляет
+лицензию на Прошивку. Предоставление лицензии и получение вознаграждения за неё сами по себе не
+делают Разработчика майнером. Разработчик не ведёт майнинг от имени Пользователя и не принимает
+на себя обязанности Пользователя как майнера. Пользователь самостоятельно и в полном объёме
+отвечает за соблюдение применимых к нему требований к майнингу, включая регистрацию, отчётность,
+налоги и ограничения на использование электроэнергии.
+
+Вознаграждение за лицензию предоставляется в виде доли вычислительной мощности устройства во
+время майнинга. При стандартных условиях на комиссионные задания выделяется в общей сложности 3
+% хешрейта устройства. Если партнёрские комиссии не предусмотрены, все 3 % приходятся на
+комиссию Разработчика (DevFee). В партнёрской конфигурации в общие 3 % входят доля Разработчика
+и отдельные доли партнёров по пункту 5.2. Прошивка выполняет задания соответствующих пулов на
+устройстве Пользователя. Перевод средств с кошелька Пользователя не требуется. На фактические
+начисления влияют принятые пулом результаты работы (шары), сложность и доступность соединения.
+Недоступность комиссионного пула сама по себе не влечёт штрафа.
+
+5.2. В партнёрской конфигурации Прошивка автоматически распределяет мощность, выделенную по
+пункту 5.1, непосредственно на оборудовании Пользователя. Устройство выполняет задания для
+Разработчика и для каждого партнёра в соответствии с их долями. Результаты заданий партнёра
+устройство направляет непосредственно в пул на учётную запись этого партнёра. Начисления по
+таким заданиям причитаются партнёру. Разработчик не получает и не удерживает эти средства, не
+перечисляет их партнёру и не отвечает за расчёты пула с партнёром. Для крупных ферм и партнёров
+могут действовать отдельно согласованные условия. При изменении стандартной ставки для будущего
+выпуска Разработчик указывает новую ставку в условиях соответствующей версии до её принятия
+Пользователем.
+
+5.3. После учёта долей Разработчика и партнёров Пользователь по своему усмотрению может выделить
+часть оставшейся ему мощности на плату за обслуживание. Для этого Пользователь включает функцию
+«Плата за обслуживание» в настройках пулов и задаёт ставку и пулы получателя. Администратор
+вправе сделать это с информированного согласия владельца оборудования. Прошивка рассчитывает
+указанную ставку в процентах от общего хешрейта устройства. Например, если на Разработчика и
+партнёров вместе приходится 3 %, а ставка за обслуживание составляет 10 %, то на обслуживание
+выделяется 10 % общего хешрейта, а на пулы Пользователя — 87 %.
+
+Условия обслуживания и расчётов определяют Пользователь и лицо, оказывающее обслуживание.
+Разработчик предоставляет возможность настроить распределение мощности. Он не устанавливает
+плату за обслуживание, не выбирает её получателя, не участвует в расчётах и не регулирует
+отношения сторон по поводу этой платы.
+
+5.4. Пользователь обязуется не обходить механизм DevFee и не вмешиваться умышленно в расчёт
+комиссии, подключение к её пулам или учёт заданий с целью уменьшить комиссию, скрыть её либо
+перенаправить другому получателю.
+
+6. Получение Прошивки и проверка подлинности
+
+6.1. Официальные источники загрузки — раздел загрузок сайта GMiner и страница выпусков
+репозитория GMiner ASIC. Разработчик также может письменно обозначить другой источник или
+уполномочить распространителя на поставку конкретных комплектов.
+
+https://gminer.pro/download/
+https://github.com/develsoftware/GMinerAsicRelease/releases
+
+6.2. Перед установкой сверьте выпуск, модель устройства и тип управляющей платы с описанием
+совместимости. Если для файла опубликованы контрольная сумма или подпись, проверьте их. Ссылки
+из чатов, обзоров и каталогов сами по себе не подтверждают происхождения размещённой там копии.
+Официальный репозиторий и каналы проекта перечислены в документации GMiner ASIC.
+
+7. Распространение и ограничения
+
+7.1. Для передачи экземпляров Прошивки третьим лицам или предоставления им возможности получить
+копию, за плату или безвозмездно, требуется предварительное письменное разрешение Разработчика.
+Оно действует в пределах согласованных версий, способов поставки, территории и срока. Это
+относится к зеркалам и файловым хостингам, распространению через сторонние установщики и сервисы
+массового развёртывания, а также к коммерческой поставке устройств с предустановленной
+Прошивкой. Партнёр вправе оформлять и распространять Toolkit в пределах полученного разрешения.
+
+7.2. С учётом обязательных норм закона отдельное письменное разрешение требуется для
+модификации, декомпиляции, дизассемблирования и создания производных версий собственных
+компонентов Разработчика, а также для перепаковки Комплекта поставки. Запрещается выдавать
+изменённую сборку за официальную, обходить проверки подлинности и целостности собственных
+компонентов Разработчика, подменять подписи и сведения о версии, удалять текст соглашения и
+уведомления о правах либо помогать другим лицам совершать эти действия. Штатная настройка пулов,
+профилей работы и параметров устройства разрешена по пункту 4.2.
+
+7.3. Для установки Прошивки, майнинга и удалённого управления чужим устройством необходимо
+информированное разрешение владельца или уполномоченного им лица. Скрытый майнинг запрещён.
+
+8. Документация, ссылки и обозначения
+
+8.1. Пользователь вправе пользоваться инструкциями, описаниями выпусков и иллюстрациями
+Разработчика для установки и эксплуатации Прошивки. Разрешены обычные ссылки на официальную
+страницу и добросовестное упоминание GMiner ASIC для идентификации продукта. Цитирование
+допускается в объёме, оправданном целью и разрешённом законом, с указанием автора и источника.
+
+8.2. Для перепубликации документации и иллюстраций за указанными пределами, перевода материалов
+для распространения и использования фирменного оформления требуется письменное разрешение
+Разработчика. Запрещается оформлять сайт, домен, рекламу или ссылку на загрузку так, чтобы
+создать ложное впечатление официального источника либо одобренного партнёрства. К использованию
+функций публичного репозитория также применяются условия GitHub.
+
+9. Установка и эксплуатация
+
+9.1. Перед записью образа сохраните настройки и проверьте порядок восстановления устройства.
+Несовместимый образ, сбой питания или прерывание записи могут привести к потере настроек,
+простою или невозможности загрузить управляющую плату. Восстановление может потребовать
+отдельного носителя или сервисного обслуживания.
+
+9.2. Пользователь выбирает профиль работы и отвечает за соответствие частот чипов, напряжения,
+нагрузки на блок питания и режима охлаждения возможностям оборудования. Автотюнинг и
+температурная защита помогают управлять нагрузкой. При недостаточном охлаждении или неподходящих
+настройках возможны перегрев, ускоренный износ, повреждение хеш-плат или блока питания, пожар.
+Условия гарантии на оборудование определяет его поставщик или изготовитель с учётом применимого
+закона. Установка сторонней прошивки и разгон могут повлиять на гарантийное обслуживание.
+
+9.3. Прошивка обменивается заданиями с пулами, запрашивает параметры комиссии и передаёт серверу
+статистики технические сведения, включая идентификатор устройства, партнёрскую привязку при её
+наличии, версию Прошивки, модель и рабочие показатели, например хешрейт, мощность и температуру.
+Пользователь отвечает за выбор пользовательских пулов, сохранность реквизитов доступа и
+ограничение доступа к веб-интерфейсу, API и резервным копиям настроек.
+
+9.4. Пользователь соблюдает применимые к его деятельности требования, в том числе в отношении
+майнинга, энергопотребления, регистрации, налогов, защиты данных, экспортного контроля и
+санкций.
+
+10. Гарантии и внешние сервисы
+
+10.1. В пределах, допускаемых законом, Прошивка предоставляется «как есть». Разработчик не
+гарантирует конкретный хешрейт, энергопотребление, доходность, непрерывную работу, сохранение
+настроек при обновлении или восстановление устройства при любом виде отказа. Условия
+обслуживания оборудования и работы пулов, сетей и кошельков определяют их поставщики.
+
+10.2. Разработчик может выпускать исправления и обновления. Публикация описания выпуска или
+ответ службы поддержки сами по себе не устанавливают срок исправления дефекта либо обязанность
+поддерживать каждую модель в будущих выпусках.
+
+11. Ответственность
+
+11.1. В пределах, допускаемых законом, Разработчик не отвечает за убытки, связанные с
+использованием или невозможностью использования Прошивки, в том числе с простоем фермы, утратой
+данных или дохода, повреждением оборудования, расходами на восстановление и электроэнергию. Это
+ограничение охватывает также потери вследствие отклонения шар, ошибок в реквизитах пула или
+кошелька, сбоев сети и использования образов из неавторизованных источников.
+
+11.2. Ограничения гарантий и ответственности применяются с сохранением прав Пользователя и
+ответственности Разработчика, которые в силу закона стороны не могут исключить или ограничить.
+
+12. Прекращение и защита прав
+
+12.1. Пользователь может прекратить действие лицензии, прекратив использование Прошивки и удалив
+её экземпляры со своих устройств и носителей. При нарушении Пользователем условий соглашения
+лицензия прекращается с момента нарушения, если обязательные нормы закона не требуют иного
+порядка. После прекращения Пользователь прекращает использование и распространение и удаляет
+находящиеся под его контролем копии собственных компонентов Разработчика, в том числе с
+управляющих плат. При необходимости для дальнейшей работы оборудования устанавливается другая
+совместимая прошивка.
+
+12.2. Разработчик вправе требовать прекращения нарушения, удаления незаконно размещённых копий,
+возмещения убытков или предусмотренной законом компенсации и использовать иные законные способы
+защиты. После прекращения сохраняют силу положения о правах на компоненты и материалы, возникших
+до прекращения обязательствах, ответственности и разрешении споров в пределах, вытекающих из их
+существа.
+
+13. Применимое право и споры
+
+13.1. Соглашение регулируется правом Российской Федерации. Споры рассматриваются компетентным
+судом Российской Федерации с соблюдением применимых правил подсудности. Обязательные нормы о
+правах потребителей и праве на обращение в суд сохраняют силу.
+
+14. Заключительные положения
+
+14.1. Если отдельное условие признано недействительным, остальные положения сохраняют силу. Если
+Разработчик сразу не воспользовался своим правом, он вправе осуществить его впоследствии.
+Передача Пользователем прав по соглашению требует предварительного письменного согласия
+Разработчика. Переход исключительного права к другому правообладателю регулируется законом.
+
+14.2. Настоящее соглашение вместе с прямо указанными для соответствующей версии условиями и
+отдельно согласованными условиями в применимой части определяет объём лицензии. Вопросы,
+относящиеся к конкретному выпуску, можно направить через официальный канал связи проекта.
+
+https://t.me/gminer_asic
