@@ -39,6 +39,11 @@ Firmware, write it to device memory, or run it, including when it comes preinsta
 not accept the terms, refrain from installing or using the Firmware and delete any copies you
 have received. By accepting the Agreement on behalf of an organization or installing the
 Firmware on someone else’s equipment, you confirm that you have authority to do so.
+If an ASIC hosting provider, service center or other contractor installs the Firmware on a
+client’s behalf, its authority must extend to replacing the firmware on the equipment concerned.
+The client accepts this Agreement either directly or through a representative authorized to
+accept it on the client’s behalf. Before installation, the contractor must give the client an
+opportunity to review this Agreement, including the terms on hashrate allocation in Section 5.
 
 3. Rights in Firmware components
 
@@ -170,6 +175,8 @@ capabilities. Autotuning and thermal protection help manage the load. Inadequate
 unsuitable settings can cause overheating, accelerated wear, damage to hashboards or the power
 supply, or fire. The equipment supplier or manufacturer sets the hardware warranty terms subject
 to applicable law. Installing third-party firmware and overclocking may affect warranty service.
+Before installation, the User must review any warranty, rental, leasing, insurance and
+maintenance terms applicable to the equipment and obtain any approvals those terms require.
 
 9.3. The Firmware exchanges mining jobs with pools, requests fee parameters and sends technical
 information to the statistics server, including the device identifier, partner affiliation if
@@ -279,6 +286,11 @@ ASIC-майнеров. В него входят программа майнин�
 устройства или запускает Прошивку, в том числе предустановленную. Если условия вам не подходят,
 откажитесь от установки и использования и удалите полученные копии. Принимая соглашение от имени
 организации или устанавливая Прошивку на чужое оборудование, вы подтверждаете свои полномочия.
+Если Прошивку устанавливает майнинг-отель, сервисный центр или иной подрядчик по поручению
+клиента, его полномочия должны включать замену прошивки на соответствующем оборудовании.
+Настоящее соглашение принимает клиент либо представитель, уполномоченный принять его от имени
+клиента. До установки подрядчик предоставляет клиенту возможность ознакомиться с соглашением,
+включая условия о распределении хешрейта по разделу 5.
 
 3. Права на компоненты Прошивки
 
@@ -410,6 +422,9 @@ https://github.com/develsoftware/GMinerAsicRelease/releases
 настройках возможны перегрев, ускоренный износ, повреждение хеш-плат или блока питания, пожар.
 Условия гарантии на оборудование определяет его поставщик или изготовитель с учётом применимого
 закона. Установка сторонней прошивки и разгон могут повлиять на гарантийное обслуживание.
+До установки Пользователь проверяет применимые к оборудованию условия гарантии, аренды, лизинга,
+страхования и сервисного обслуживания и получает согласования, если они предусмотрены этими
+условиями.
 
 9.3. Прошивка обменивается заданиями с пулами, запрашивает параметры комиссии и передаёт серверу
 статистики технические сведения, включая идентификатор устройства, партнёрскую привязку при её
