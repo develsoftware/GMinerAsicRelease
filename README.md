@@ -62,8 +62,6 @@ This software was developed from scratch, with its own vision of the mining proc
 |L9|110|BM1491|BSL41601|
 |U2L9H|170|BM1491|A5SL41701|
 
-Antminer L9 and U2L9H are supported only on Amlogic and CVITEK control boards.
-
 # Supported Control Boards
 BeagleBone, Xilinx 7007, Amlogic, Cvitek
 
